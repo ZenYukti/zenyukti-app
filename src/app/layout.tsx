@@ -28,8 +28,8 @@ const caveat = Caveat({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://app.zenyukti.in"),
-  title: "ZenYukti",
-  description: "Learn. Build. Share. — the internal home of ZenYukti.",
+  title: "ZenYukti | Team App",
+  description: "Learn. Build. Share. — the internal home of ZenYukti Team.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
